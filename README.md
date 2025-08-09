@@ -1,4 +1,4 @@
 # my-demo
 this is my first git repository
 <br>
-Author- Rohit Kumar
+Author- Rohit khan
